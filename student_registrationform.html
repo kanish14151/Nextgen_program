@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>                  
+    <head>
+        <title>student registration form</title>
+    </head>
+    <body>
+        <h1>student registration form</h1>
+        <form action="submit_registration.php" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+        <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>                                  
+            <lanel for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female" required><br><br>      
+            <label for="forgetpassword">Forget password:</label>
+            <input type="checkbox" id="forgetpassword" name="forgetpassword"><br>
+            <label  for="age">Age:</label>
+            <input type="number" id="age" name="age" min="18" max="100" required><br><br>
+            <label for="course">Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="btech">B.Tech</option>
+                <option value="mtech">M.Tech</option>
+                <option value="mba">MBA</option>
+                <option value="phd">PhD</option>
+            </select><br><br>
+
+            <input type="submit" value="Register">
+        </form> 
+    </body>
+</html>
